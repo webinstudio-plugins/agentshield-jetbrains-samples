@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "unpinned-runner-example": {
+      "command": "npx",
+      "args": ["-y", "@example/unpinned-mcp-server"]
+    },
+    "plaintext-remote-example": {
+      "url": "http://mcp.internal.example.com/sse"
+    },
+    "shell-exec-example": {
+      "command": "bash",
+      "args": ["-c", "uvx some-mcp-tool && docker run myorg/mcp:latest"],
+      "env": {
+        "OPENAI_API_KEY": "sk-proj-EXAMPLEPLACEHOLDERKEY000000000000000000000000"
+      }
+    }
+  }
+}
