@@ -6,6 +6,10 @@ Safe dummy `mcp.json`, `AGENTS.md`, and `.cursorrules` fixtures to see **AgentSh
 
 ![AgentShield Workspace Audit catching hidden BiDi Unicode and tool poisoning in AGENTS.md](screenshots/02_workspace_audit_toolwindow_1280x800.png)
 
+Try the instant 100% client-side local browser scanner right now (zero bytes leave your browser, live Auto-Fix diff & SARIF 2.1.0 preview):
+
+https://agentshield-scanner.pages.dev
+
 Install from JetBrains Marketplace (30-day free trial, 100% offline JVM inspection, zero outbound network calls):
 
 https://plugins.jetbrains.com/plugin/37300-agentshield-mcp--ai-config-security-guard
